@@ -622,6 +622,17 @@ footer p {
         margin-bottom: 30px;
     }
 
+    header::before {
+        content: "";
+        position: absolute;
+        bottom: 100%;
+        left: -25px;
+        right: -25px;
+        height: 100px;
+        background-color: var(--background);
+        pointer-events: none;
+    }
+
     nav {
         gap: 20px;
         flex-wrap: wrap;
