@@ -465,11 +465,11 @@ main .page-intro h2,
 }
 
 .names .quotation p:lang(zh) {
-    font-size: 22px;
+    font-family: "Guange", serif;
+    font-size: 34px;
     letter-spacing: 2px;
     margin-bottom: 4px;
 }
-
 
 /* ============================================================
    10. Favorites
