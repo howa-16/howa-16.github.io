@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Preview</title>
+
+    <style>
+
+        @font-face {
+            font-family: "Guange";
+            src: url("fonts/guange.ttf") format("truetype");
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .preview {
+            width: 1200px;
+            height: 630px;
+            box-sizing: border-box;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background-color: #f9f7f2;
+            color: #292929;
+        }
+
+        .signature {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .english {
+            font-family: Georgia, serif;
+            font-size: 100px;
+        }
+
+        .chinese {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            font-family: "Guange", serif;
+            font-size: 80px;
+            letter-spacing: 12px;
+            margin-left: -11px;
+        }
+
+        .seal {
+            width: 28px;
+            height: auto;
+            mix-blend-mode: multiply;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="preview">
+
+        <div class="signature">
+
+            <div class="english">aaron cheung</div>
+
+            <div class="chinese" lang="zh-Hant">
+                <span>端樂張浩華</span>
+                <img class="seal" src="seal.jpg" alt="">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
