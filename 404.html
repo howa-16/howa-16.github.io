@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>404 · Page not found | Aaron Cheung</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        main.lost {
+            display: block;
+            padding: clamp(8px, 6vh, 72px) 0;
+        }
+
+        .lost h2 {
+            margin: 0;
+            font-size: 36px;
+            line-height: 1.3;
+        }
+
+        .lost figure {
+            margin: 32px 0 40px;
+        }
+
+        .lost blockquote {
+            margin: 0;
+        }
+
+        .lost blockquote p {
+            margin: 0 0 10px;
+        }
+
+        .lost blockquote p:lang(zh) {
+            font-family: var(--font-calligraphy);
+            font-size: clamp(24px, 8.5vw, 48px);
+            line-height: 1.4;
+        }
+
+        .lost figcaption {
+            font-family: var(--font-chinese);
+            font-size: 16px;
+            color: var(--secondary);
+        }
+
+        .lost figcaption a {
+            color: inherit;
+        }
+
+        .lost figcaption a:is(:hover, :focus-visible) {
+            color: var(--link);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1><a href="/">aaron cheung</a></h1>
+        <nav>
+            <a href="/">home</a>
+            <a href="/about.html">about</a>
+            <a href="/names.html">names</a>
+            <a href="/favs.html">favs</a>
+        </nav>
+    </header>
+
+    <main class="lost">
+        <h2 aria-label="404 · Page not found">404</h2>
+
+        <figure>
+            <blockquote>
+                <p lang="zh-Hant">尋向所誌遂迷不復得路</p>
+                <p><i>They sought the marks made earlier, but lost their way and could no longer find the path.</i></p>
+            </blockquote>
+            <figcaption lang="zh-Hant">
+                陶淵明<a href="https://zh.wikisource.org/zh-hant/桃花源記"
+                       target="_blank" rel="noopener noreferrer">《桃花源記》</a>· "The Peach Blossom Spring" (Tao Qian)
+            </figcaption>
+        </figure>
+
+        <a href="index.html">← return home · <span lang="zh-Hant">回首頁</span></a>
+    </main>
+</body>
+</html>

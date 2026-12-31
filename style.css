@@ -128,6 +128,47 @@ nav a[aria-current="location"] {
     text-decoration-thickness: 1px;
 }
 
+/* Language switch */
+
+nav {
+    align-items: center;
+}
+
+nav .language {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+nav .language:hover,
+nav .language:focus-visible {
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Traditional Chinese navigation */
+
+html[lang="zh-Hant"] header h1 {
+    font-family: var(--font-calligraphy);
+    font-size: 45px;
+    letter-spacing: 5px;
+}
+
+html[lang="zh-Hant"] nav {
+    font-family: var(--font-chinese);
+    font-size: 19px;
+}
+
+html[lang="zh-Hant"] nav .language {
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
 
 /* ============================================================
    05. Shared page layout
@@ -219,6 +260,10 @@ main .page-intro h2,
     border-radius: 4px;
 }
 
+html[lang="zh-Hant"] .sidebar img {
+    object-position: center 30%;
+}
+
 
 /* Contact links */
 
@@ -254,11 +299,27 @@ main .page-intro h2,
     text-decoration: none;
 }
 
+html[lang="zh-Hant"] .sidebar .chinese-name {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: normal;
+    line-height: 1.3;
+}
+
 
 /* Biography */
 
 .biography h2 {
     margin: 0 0 15px;
+}
+
+.greeting {
+    font-family: var(--font-calligraphy);
+    font-size: 45px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-left: -20px;
 }
 
 
@@ -343,6 +404,12 @@ main .page-intro h2,
     text-decoration: none;
 }
 
+html[lang="zh-Hant"] .work > h2 {
+    font-family: var(--font-calligraphy);
+    font-size: 35px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
 
 /* ============================================================
    08. Selected coursework
@@ -414,6 +481,91 @@ main .page-intro h2,
     color: var(--secondary);
 }
 
+/* ============================================================
+   Chinese — 所修課程選錄
+   ============================================================ */
+
+/* Section layout */
+
+html[lang="zh-Hant"] .coursework section {
+    max-width: 950px;
+    margin: 35px auto 0;
+}
+
+html[lang="zh-Hant"] .coursework h3 {
+    font-family: var(--font-calligraphy);
+    font-size: 40px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    line-height: 1.3;
+    margin: 0 0 5px;
+}
+
+
+/* Table typography */
+
+html[lang="zh-Hant"] .coursework table {
+    font-family: Georgia, var(--font-chinese);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* Desktop table layout */
+
+@media (min-width: 769px) {
+
+    html[lang="zh-Hant"] .coursework td {
+        padding: 3px 0;
+    }
+
+    /* Course number */
+
+    html[lang="zh-Hant"] .coursework td:nth-child(1) {
+        width: 18%;
+        font-size: 16px;
+        color: var(--secondary);
+    }
+
+    /* Course title */
+
+    html[lang="zh-Hant"] .coursework td:nth-child(2) {
+        width: 31%;
+    }
+
+    /* Instructor */
+
+    html[lang="zh-Hant"] .coursework td:nth-child(3) {
+        width: 36%;
+        font-family: Georgia, serif;
+        font-size: 16px;
+    }
+
+    /* Semester */
+
+    html[lang="zh-Hant"] .coursework td:nth-child(4) {
+        width: 15%;
+        font-size: 16px;
+        color: var(--secondary);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    html[lang="zh-Hant"] .coursework section {
+        margin-top: 30px;
+    }
+
+    html[lang="zh-Hant"] .coursework h3 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+}
 
 /* ============================================================
    09. Names
@@ -469,6 +621,74 @@ main .page-intro h2,
     font-size: 34px;
     letter-spacing: 2px;
     margin-bottom: 4px;
+}
+
+/* ============================================================
+   Chinese — 名號考
+   ============================================================ */
+
+/* Chinese names */
+
+html[lang="zh-Hant"] .names > h2:lang(zh) {
+    font-family: var(--font-calligraphy);
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+
+/* English names and nicknames */
+
+html[lang="zh-Hant"] .names > h2:lang(en) {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: normal;
+}
+
+
+/* Body text */
+
+html[lang="zh-Hant"] .names section p {
+    font-family: Georgia, var(--font-chinese);
+    line-height: 1.8;
+}
+
+
+/* Pronunciation */
+
+html[lang="zh-Hant"] .names .pronunciation {
+    font-family: Georgia, var(--font-chinese);
+    font-size: 16px;
+    font-style: italic;
+    color: var(--secondary);
+}
+
+
+/* Classical quotations */
+
+html[lang="zh-Hant"] .names .quotation p {
+    font-family: var(--font-calligraphy);
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    line-height: 1.6;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    html[lang="zh-Hant"] .names .quotation {
+        margin: 20px 0;
+    }
+
+    html[lang="zh-Hant"] .names .quotation p {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
 }
 
 /* ============================================================
@@ -537,7 +757,7 @@ main .page-intro h2,
 
 /* Chinese typography */
 
-.favorites :lang(zh) {
+:where(html[lang="en"]) .favorites :lang(zh) {
     font-family: var(--font-chinese);
     font-size: 20px;
 }
@@ -554,6 +774,139 @@ main .page-intro h2,
 .favorites .script cite:lang(zh) {
     font-family: var(--font-chinese);
     font-size: 20px;
+}
+
+/* ============================================================
+   Chinese — 愛好
+   ============================================================ */
+
+/* General typography */
+
+html[lang="zh-Hant"] .favorites {
+    font-family: Georgia, var(--font-chinese);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* Section headings */
+
+html[lang="zh-Hant"] .favorites > h2 {
+    font-family: var(--font-calligraphy);
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+
+/* Subsection headings */
+
+html[lang="zh-Hant"] .favorites h3 {
+    font-family: var(--font-chinese);
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 28px 0 10px;
+}
+
+html[lang="zh-Hant"] .favorites h3:first-child {
+    margin-top: 0;
+}
+
+
+/* Lists */
+
+html[lang="zh-Hant"] .favorites li {
+    margin-bottom: 6px;
+}
+
+html[lang="zh-Hant"] .favorites li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Restaurants */
+
+html[lang="zh-Hant"] .favorites article {
+    margin-bottom: 18px;
+}
+
+html[lang="zh-Hant"] .favorites article:last-child {
+    margin-bottom: 0;
+}
+
+html[lang="zh-Hant"] .favorites .location {
+    font-size: 15px;
+    color: var(--secondary);
+}
+
+html[lang="zh-Hant"] .favorites .recommendation {
+    font-family: Georgia, var(--font-chinese);
+    font-size: 16px;
+    font-style: normal;
+    color: var(--secondary);
+    margin-top: 2px;
+}
+
+
+/* English text */
+
+html[lang="zh-Hant"] .favorites [lang="en"] {
+    font-family: Georgia, serif;
+}
+
+
+/* Chinese book titles */
+
+html[lang="zh-Hant"] .favorites .chinese-books cite {
+    font-family: var(--font-calligraphy);
+    font-size: 24px;
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/* Calligraphy */
+
+html[lang="zh-Hant"] .favorites .script cite {
+    font-family: var(--font-chinese);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: normal;
+}
+
+html[lang="zh-Hant"] .favorites .script li {
+    line-height: 1.8;
+}
+
+
+/* Websites */
+
+html[lang="zh-Hant"] .favorites .websites {
+    margin-top: 15px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    html[lang="zh-Hant"] .favorites > h2 {
+        font-size: 28px;
+    }
+
+    html[lang="zh-Hant"] .favorites h3 {
+        margin-top: 20px;
+    }
+
+    html[lang="zh-Hant"] .favorites .location {
+        font-size: 14px;
+    }
+
+    html[lang="zh-Hant"] .favorites .chinese-books cite {
+        font-size: 22px;
+    }
+
 }
 
 
