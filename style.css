@@ -157,6 +157,7 @@ html[lang="zh-Hant"] header h1 {
     font-family: var(--font-calligraphy);
     font-size: 45px;
     letter-spacing: 5px;
+    line-height: 48px;
 }
 
 html[lang="zh-Hant"] nav {
