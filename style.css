@@ -282,7 +282,7 @@ html[lang="zh-Hant"] .sidebar img {
     font-size: 36px;
     font-weight: normal;
     letter-spacing: 5px;
-    line-height: 1.3;
+    line-height: 42px;
 }
 
 .sidebar .chinese-name a {
@@ -305,7 +305,7 @@ html[lang="zh-Hant"] .sidebar .chinese-name {
     font-size: 28px;
     font-weight: normal;
     letter-spacing: normal;
-    line-height: 1.3;
+    line-height: 42px;
 }
 
 
